@@ -1,0 +1,5 @@
+DEVICE                   ADDRESS              READINGS   MIN   MAX SPREAD
+device-571e7a            ••:••:••:••:••:••           8   -85   -65     20
+device-552d95            ••:••:••:••:••:••           8   -88   -74     14
+device-424cce            ••:••:••:••:••:••           9   -88   -77     11
+device-049f1c            ••:••:••:••:••:••           7   -84   -77      7

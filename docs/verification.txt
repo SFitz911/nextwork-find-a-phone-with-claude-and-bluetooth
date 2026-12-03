@@ -1,0 +1,14 @@
+$ mkdir -p docs && /workspace/nextwork-portfolio/.venv/bin/python findphone.py survey > docs/survey.txt && /workspace/nextwork-portfolio/.venv/bin/python findphone.py hunt --record docs/hunt.csv --wav docs/hunt-clicks.wav | tail -8 && /workspace/nextwork-portfolio/.venv/bin/python findphone.py map --out docs/signal-map.md > /dev/null && /workspace/nextwork-portfolio/.venv/bin/python -m pytest -q -p no:cacheprovider test_findphone.py
+
+t= 23.0s  Sean's Earbuds:  -71.0 dBm  same room        clicks every 0.9 s
+t= 24.0s  Sean's Earbuds:  -68.0 dBm  same room        clicks every 0.806 s
+t= 25.0s  Sean's Earbuds:  -61.0 dBm  close            clicks every 0.585 s
+t= 26.0s  Sean's Earbuds:  -50.0 dBm  very close       clicks every 0.238 s
+t= 27.0s  Sean's Earbuds:  -50.0 dBm  very close       clicks every 0.238 s
+t= 28.0s  Sean's Earbuds:  -49.0 dBm  very close       clicks every 0.206 s
+t= 29.0s  Sean's Earbuds:  -47.0 dBm  very close       clicks every 0.143 s
+strongest reading -47 dBm at t=29.0s; clicks stop when the signal is stale (>10 s)
+.....                                                                    [100%]
+5 passed in 0.23s
+
+[exit code 0]
